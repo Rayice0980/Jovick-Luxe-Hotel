@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: #222;
+}
+header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 80px;
+}
+
+.logo img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+  padding: 4px;
+  background-color: #111;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.logo-text span:first-child {
+  font-size: 18px;
+  font-weight: bold;
+  font-family: georgia serif;
+  color: rgb(248, 234, 208);
+}
+
+.logo-text span:last-child {
+  font-size: 10px;
+  color: #c9a227;
+  font-family: georgia serif;
+}
+nav {
+  display: flex;
+  gap: 40px;
+}
+nav > a {
+  display: flex;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+button {
+  background-color: #c9a227;
+  height: 35px;
+  width: 100px;
+  border-radius: 12px;
+  color: black;
+  border: 1px solid #c9a227;
+  font-weight: 700;
+  transition: 0.3 ease;
+}
+button:hover {
+  color: rgb(0, 0, 0);
+  background-color: white;
+  border-color: #c9a227;
+}
+.hero {
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0)),
+    url(images/hotel-hero-img.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  padding: 50px;
+}
+.hero-content {
+  color: white;
+  text-align: left;
+}
+.hero-content h1 {
+  font-size: 50px;
+  font-family: georgia serif;
+  padding-bottom: 20px;
+}
+.hero-content p {
+  width: 400px;
+  overflow-wrap: break-word;
+  font-size: 18px;
+  padding-bottom: 30px;
+}
+.hero-content button {
+  width: 150px;
+  padding: 10px;
+}
+.about-section {
+  background-color: rgb(236, 236, 236);
+  display: flex;
+
+  justify-content: space-between;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.about-sumary {
+  flex: 1;
+  min-width: 0;
+}
+.about-sumary h2 {
+  text-align: left;
+  padding-top: 20px;
+  padding-bottom: 15px;
+  font-weight: 700px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 30px;
+}
+.about-sumary p {
+  max-width: 400px;
+  overflow-wrap: break-word;
+  line-height: 1.7;
+  padding-bottom: 20px;
+}
+.about-sumary button {
+  color: white;
+  background-color: black;
+  padding: 10px;
+  width: 150px;
+}
+.about-sumary button:hover {
+  background-color: white;
+  color: black;
+  border: none;
+}
+.about-image img {
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  width: 100%;
+  border-radius: 15px; 
+}
+
