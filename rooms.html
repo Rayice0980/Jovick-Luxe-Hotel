@@ -1,32 +1,80 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rooms | Jovick Luxe Hotel</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header>
-      <div class="logo">
-        <img src="images/jovick-logo.jpg" alt="Jovick Logo" />
-
-        <div class="logo-text">
-          <span>JOVICK</span>
-          <span>LUXE HOTEL</span>
-        </div>
-      </div>
-
-      <nav>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms | Jovick Luxe Hotel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Jovick Luxe Hotel home">
+      <img class="brand-logo" src="images/jovick-logo.jpg" alt="">
+      <span>JOVICK <small>LUXE HOTEL</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="rooms.html" aria-current="page">Rooms</a>
         <a href="about.html">About</a>
         <a href="gallery.html">Gallery</a>
         <a href="contact.html">Contact</a>
-
-        <button>Book Now</button>
+      <a class="button gold" href="booking.html">Book Now</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-banner rooms-banner">
+      <h1>Our Rooms</h1>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><span aria-current="page">Our Rooms</span></nav>
+    </section>
+    <section class="section"><h2 class="center">Luxury Rooms for Every Guest</h2>
+      <p class="center">Choose from our premium rooms, designed for your comfort.</p>
+      <div class="room-grid">
+        <article class="room-card">
+          <img src="images/hotel room 1.jpg" alt="Standard Room bedroom" loading="lazy">
+          <div class="card-body"><h3>Standard Room</h3><p class="price">$80 <span>/ night</span></p>
+            <p>A restful retreat with essential amenities for a comfortable stay.</p><ul><li>Free Wi-Fi</li><li>Air conditioning</li><li>Complimentary breakfast</li></ul>
+            <a class="button dark" href="booking.html" aria-label="Book Now: Standard Room">Book Now</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="images/deluxe-room.jpg" alt="Deluxe Room bedroom" loading="lazy">
+          <div class="card-body"><h3>Deluxe Room</h3><p class="price">$120 <span>/ night</span></p>
+            <p>Elegant furnishings and a minibar add comfort to your stay.</p><ul><li>Free Wi-Fi</li><li>Air conditioning</li><li>Minibar</li></ul>
+            <a class="button dark" href="booking.html" aria-label="Book Now: Deluxe Room">Book Now</a>
+          </div>
+        </article>
+        <article class="room-card">
+          <img src="images/executive-suite.jpg" alt="Executive Suite bedroom" loading="lazy">
+          <div class="card-body"><h3>Executive Suite</h3><p class="price">$180 <span>/ night</span></p>
+            <p>A spacious suite with a living area for work or relaxation.</p><ul><li>Free Wi-Fi</li><li>Air conditioning</li><li>Living area</li></ul>
+            <a class="button dark" href="booking.html" aria-label="Book Now: Executive Suite">Book Now</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-cta">
+      <div><h2>Your Perfect Stay Awaits</h2><p>Book now and enjoy a memorable experience.</p></div>
+      <a class="button gold" href="booking.html">Book Now</a>
+    </div>
+    <div class="footer-grid">
+      <div class="brand"><img class="brand-logo" src="images/jovick-logo.jpg" alt=""><span>JOVICK <small>LUXE HOTEL</small></span></div>
+      <nav aria-label="Footer navigation"><h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
       </nav>
-    </header>
-    <h1>Our Rooms</h1>
-  </body>
+      <div><h3>Contact Info</h3>
+        <a href="tel:+2349158950008">+234 915 895 0008</a>
+        <a href="mailto:josiahjohnpaul123@gmail.com">josiahjohnpaul123@gmail.com</a>
+        <p>Abuja, Nigeria</p>
+      </div>
+      <div><h3>Get in Touch</h3><a href="contact.html">Contact the hotel</a><a href="gallery.html">Explore the gallery</a></div>
+    </div>
+    <p class="copyright">© 2026 Jovick Luxe Hotel. All rights reserved.</p>
+  </footer>
+</body>
 </html>

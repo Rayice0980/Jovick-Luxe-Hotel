@@ -1,11 +1,82 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact | Jovick Luxe Hotel</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Jovick Luxe Hotel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Jovick Luxe Hotel home">
+      <img class="brand-logo" src="images/jovick-logo.jpg" alt="">
+      <span>JOVICK <small>LUXE HOTEL</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      <a class="button gold" href="tel:+2349158950008">Call to Book</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-banner exterior-banner">
+      <h1>Contact Us</h1>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><span aria-current="page">Contact</span></nav>
+    </section>
+    <section class="section contact-layout">
+      <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p>We’d love to hear from you. Contact us for bookings, inquiries or assistance.</p>
+        <address class="contact-list">
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">☎</span>
+            <div><strong>Phone</strong><a href="tel:+2349158950008">+234 915 895 0008</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">✉</span>
+            <div><strong>Email</strong><a href="mailto:josiahjohnpaul123@gmail.com">josiahjohnpaul123@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">⌖</span>
+            <div><strong>Location</strong><span>Abuja, Nigeria</span></div>
+          </div>
+        </address>
+      </div>
+      <form class="contact-form" aria-describedby="form-note"><h2>Send Us a Message</h2>
+        <p id="form-note">Form preview only. Please call or email us to get in touch.</p>
+        <label for="name">Name</label><input id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="subject">Subject</label><input id="subject" name="subject" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell us how we can help" required></textarea>
+        <button type="submit" disabled>Send Message</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-cta">
+      <div><h2>Your Perfect Stay Awaits</h2><p>Book now and enjoy a memorable experience.</p></div>
+      <a class="button gold" href="booking.html">Book Now</a>
+    </div>
+    <div class="footer-grid">
+      <div class="brand"><img class="brand-logo" src="images/jovick-logo.jpg" alt=""><span>JOVICK <small>LUXE HOTEL</small></span></div>
+      <nav aria-label="Footer navigation"><h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div><h3>Contact Info</h3>
+        <a href="tel:+2349158950008">+234 915 895 0008</a>
+        <a href="mailto:josiahjohnpaul123@gmail.com">josiahjohnpaul123@gmail.com</a>
+        <p>Abuja, Nigeria</p>
+      </div>
+      <div><h3>Get in Touch</h3><a href="contact.html">Contact the hotel</a><a href="gallery.html">Explore the gallery</a></div>
+    </div>
+    <p class="copyright">© 2026 Jovick Luxe Hotel. All rights reserved.</p>
+  </footer>
+</body>
 </html>
