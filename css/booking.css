@@ -1,0 +1,42 @@
+.booking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 60px);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.booking-info > p {
+  max-width: 48ch;
+  margin-bottom: 28px;
+}
+
+.booking-info h3 {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--grey);
+}
+
+.booking-info .contact-list {
+  margin-top: 18px;
+}
+
+.booking-info .contact-item {
+  padding: 12px 14px;
+  border: 1px solid var(--grey);
+  border-radius: 10px;
+  background: var(--white);
+}
+
+.booking-form > p {
+  margin-bottom: 6px;
+}
+
+.booking-form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  background: #fff;
+  font: inherit;
+}

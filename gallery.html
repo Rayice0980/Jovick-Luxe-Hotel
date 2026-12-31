@@ -1,66 +1,142 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gallery | Jovick Luxe Hotel</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Jovick Luxe Hotel home">
-      <img class="brand-logo" src="images/jovick-logo.jpg" alt="">
-      <span>JOVICK <small>LUXE HOTEL</small></span>
-    </a>
-    <nav class="site-nav" aria-label="Main navigation">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Jovick Luxe Hotel</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+    <link rel="stylesheet" href="css/media.css" />
+    <script src="js/menu.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Jovick Luxe Hotel home">
+        <img class="brand-logo" src="images/jovick-logo.jpg" alt="" />
+        <span>JOVICK <small>LUXE HOTEL</small></span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        aria-label="Toggle navigation"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="main-navigation" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="rooms.html">Rooms</a>
         <a href="about.html">About</a>
         <a href="gallery.html" aria-current="page">Gallery</a>
         <a href="contact.html">Contact</a>
-      <a class="button gold" href="booking.html">Book Now</a>
-    </nav>
-  </header>
-  <main>
-    <section class="page-banner exterior-banner">
-      <h1>Our Gallery</h1>
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><span aria-current="page">Our Gallery</span></nav>
-    </section>
-    <section class="section"><h2>Explore the Hotel</h2><p>Discover the spaces and facilities of Jovick Luxe Hotel.</p>
-      <div class="gallery-grid">
-        <figure><img src="images/hotel-hero-img.jpg" alt="Hotel exterior" loading="lazy"><figcaption>Hotel exterior</figcaption></figure>
-        <figure><img src="images/hotel room 1.jpg" alt="Standard bedroom" loading="lazy"><figcaption>Standard bedroom</figcaption></figure>
-        <figure><img src="images/deluxe-room.jpg" alt="Deluxe bedroom" loading="lazy"><figcaption>Deluxe bedroom</figcaption></figure>
-        <figure><img src="images/executive-suite.jpg" alt="Executive suite" loading="lazy"><figcaption>Executive suite</figcaption></figure>
-        <figure><img src="images/swimming-pool.jpg" alt="Swimming pool" loading="lazy"><figcaption>Swimming pool</figcaption></figure>
-        <figure><img src="images/restaurant.jpg" alt="Restaurant" loading="lazy"><figcaption>Restaurant</figcaption></figure>
-        <figure><img src="images/gym.jpg" alt="Fitness centre" loading="lazy"><figcaption>Fitness centre</figcaption></figure>
-        <figure><img src="images/spa.jpg" alt="Spa" loading="lazy"><figcaption>Spa</figcaption></figure>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <div class="footer-cta">
-      <div><h2>Your Perfect Stay Awaits</h2><p>Book now and enjoy a memorable experience.</p></div>
-      <a class="button gold" href="booking.html">Book Now</a>
-    </div>
-    <div class="footer-grid">
-      <div class="brand"><img class="brand-logo" src="images/jovick-logo.jpg" alt=""><span>JOVICK <small>LUXE HOTEL</small></span></div>
-      <nav aria-label="Footer navigation"><h3>Quick Links</h3>
-        <a href="index.html">Home</a>
-        <a href="rooms.html">Rooms</a>
-        <a href="about.html">About</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Contact</a>
+        <a class="button gold" href="booking.html">Book Now</a>
       </nav>
-      <div><h3>Contact Info</h3>
-        <a href="tel:+2349158950008">+234 915 895 0008</a>
-        <a href="mailto:josiahjohnpaul123@gmail.com">josiahjohnpaul123@gmail.com</a>
-        <p>Abuja, Nigeria</p>
+    </header>
+    <main>
+      <section class="page-banner exterior-banner">
+        <h1>Our Gallery</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">›</span
+          ><span aria-current="page">Our Gallery</span>
+        </nav>
+      </section>
+      <section class="section">
+        <h2>Explore the Hotel</h2>
+        <p>Discover the spaces and facilities of Jovick Luxe Hotel.</p>
+        <div class="gallery-grid">
+          <figure>
+            <img
+              src="images/hotel-hero-img.jpg"
+              alt="Hotel exterior"
+              loading="lazy"
+            />
+            <figcaption>Hotel exterior</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="images/hotel room 1.jpg"
+              alt="Standard bedroom"
+              loading="lazy"
+            />
+            <figcaption>Standard bedroom</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="images/deluxe-room.jpg"
+              alt="Deluxe bedroom"
+              loading="lazy"
+            />
+            <figcaption>Deluxe bedroom</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="images/executive-suite.jpg"
+              alt="Executive suite"
+              loading="lazy"
+            />
+            <figcaption>Executive suite</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="images/swimming-pool.jpg"
+              alt="Swimming pool"
+              loading="lazy"
+            />
+            <figcaption>Swimming pool</figcaption>
+          </figure>
+          <figure>
+            <img src="images/restaurant.jpg" alt="Restaurant" loading="lazy" />
+            <figcaption>Restaurant</figcaption>
+          </figure>
+          <figure>
+            <img src="images/gym.jpg" alt="Fitness centre" loading="lazy" />
+            <figcaption>Fitness centre</figcaption>
+          </figure>
+          <figure>
+            <img src="images/spa.jpg" alt="Spa" loading="lazy" />
+            <figcaption>Spa</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-cta">
+        <div>
+          <h2>Your Perfect Stay Awaits</h2>
+          <p>Book now and enjoy a memorable experience.</p>
+        </div>
+        <a class="button gold" href="booking.html">Book Now</a>
       </div>
-      <div><h3>Get in Touch</h3><a href="contact.html">Contact the hotel</a><a href="gallery.html">Explore the gallery</a></div>
-    </div>
-    <p class="copyright">© 2026 Jovick Luxe Hotel. All rights reserved.</p>
-  </footer>
-</body>
+      <div class="footer-grid">
+        <div class="brand">
+          <img class="brand-logo" src="images/jovick-logo.jpg" alt="" /><span
+            >JOVICK <small>LUXE HOTEL</small></span
+          >
+        </div>
+        <nav aria-label="Footer navigation">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="rooms.html">Rooms</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div>
+          <h3>Contact Info</h3>
+          <a href="tel:+2349158950008">+234 915 895 0008</a>
+          <a href="mailto:josiahjohnpaul123@gmail.com"
+            >josiahjohnpaul123@gmail.com</a
+          >
+          <p>Abuja, Nigeria</p>
+        </div>
+        <div>
+          <h3>Get in Touch</h3>
+          <a href="contact.html">Contact the hotel</a
+          ><a href="gallery.html">Explore the gallery</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Jovick Luxe Hotel. All rights reserved.</p>
+    </footer>
+  </body>
 </html>

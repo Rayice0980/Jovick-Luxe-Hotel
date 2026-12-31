@@ -1,73 +1,150 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Book a Stay | Jovick Luxe Hotel</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Jovick Luxe Hotel home">
-      <img class="brand-logo" src="images/jovick-logo.jpg" alt="">
-      <span>JOVICK <small>LUXE HOTEL</small></span>
-    </a>
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="rooms.html">Rooms</a>
-      <a href="about.html">About</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="contact.html">Contact</a>
-      <a class="button gold" href="booking.html" aria-current="page">Book Now</a>
-    </nav>
-  </header>
-  <main>
-    <section class="page-banner">
-      <h1>Book Your Stay</h1>
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a><span aria-hidden="true">›</span><span aria-current="page">Booking</span>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Stay | Jovick Luxe Hotel</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/booking.css" />
+    <link rel="stylesheet" href="css/media.css" />
+    <script src="js/menu.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Jovick Luxe Hotel home">
+        <img class="brand-logo" src="images/jovick-logo.jpg" alt="" />
+        <span>JOVICK <small>LUXE HOTEL</small></span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+        aria-label="Toggle navigation"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="main-navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a class="button gold" href="booking.html" aria-current="page"
+          >Book Now</a
+        >
       </nav>
-    </section>
-    <section class="section booking-layout">
-      <div>
-        <h2>Plan Your Visit</h2>
-        <p>Choose your room and preferred stay dates. For confirmed availability, please contact our team.</p>
-        <p><a href="tel:+2349158950008">Call +234 915 895 0008</a></p>
-        <p><a href="mailto:josiahjohnpaul123@gmail.com">Email the hotel</a></p>
+    </header>
+    <main>
+      <section class="page-banner">
+        <h1>Book Your Stay</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">›</span
+          ><span aria-current="page">Booking</span>
+        </nav>
+      </section>
+      <section class="section booking-layout">
+        <div class="booking-info">
+          <h2>Plan Your Visit</h2>
+          <p>
+            Choose your room and preferred stay dates. For confirmed
+            availability, please contact our team.
+          </p>
+          <h3>Get in Touch</h3>
+          <address class="contact-list">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">☎</span>
+              <div>
+                <strong>Phone</strong
+                ><a href="tel:+2349158950008">+234 915 895 0008</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              <div>
+                <strong>Email</strong
+                ><a href="mailto:josiahjohnpaul123@gmail.com"
+                  >josiahjohnpaul123@gmail.com</a
+                >
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">⌖</span>
+              <div><strong>Location</strong><span>Abuja, Nigeria</span></div>
+            </div>
+          </address>
+        </div>
+        <form class="contact-form booking-form" aria-describedby="booking-note">
+          <h2>Reservation Details</h2>
+          <p id="booking-note">
+            Booking and online payment are not connected yet. No room is
+            reserved by this preview.
+          </p>
+          <label for="room">Room type</label>
+          <select id="room" name="room" required>
+            <option value="">Choose a room</option>
+            <option>Standard Room — $80 / night</option>
+            <option>Deluxe Room — $120 / night</option>
+            <option>Executive Suite — $180 / night</option>
+          </select>
+          <label for="check-in">Check-in date</label>
+          <input id="check-in" name="check-in" type="date" required />
+          <label for="check-out">Check-out date</label>
+          <input id="check-out" name="check-out" type="date" required />
+          <label for="guest-name">Guest name</label>
+          <input
+            id="guest-name"
+            name="guest-name"
+            autocomplete="name"
+            required
+          />
+          <label for="guest-email">Email</label>
+          <input
+            id="guest-email"
+            name="guest-email"
+            type="email"
+            autocomplete="email"
+            required
+          />
+          <button type="submit" disabled>Continue to Payment</button>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-cta">
+        <div>
+          <h2>Your Perfect Stay Awaits</h2>
+          <p>Explore our rooms before planning your visit.</p>
+        </div>
+        <a class="button gold" href="rooms.html">Explore Rooms</a>
       </div>
-      <form class="contact-form booking-form" aria-describedby="booking-note">
-        <h2>Reservation Details</h2>
-        <p id="booking-note">Booking and online payment are not connected yet. No room is reserved by this preview.</p>
-        <label for="room">Room type</label>
-        <select id="room" name="room" required>
-          <option value="">Choose a room</option>
-          <option>Standard Room — $80 / night</option>
-          <option>Deluxe Room — $120 / night</option>
-          <option>Executive Suite — $180 / night</option>
-        </select>
-        <label for="check-in">Check-in date</label>
-        <input id="check-in" name="check-in" type="date" required>
-        <label for="check-out">Check-out date</label>
-        <input id="check-out" name="check-out" type="date" required>
-        <label for="guest-name">Guest name</label>
-        <input id="guest-name" name="guest-name" autocomplete="name" required>
-        <label for="guest-email">Email</label>
-        <input id="guest-email" name="guest-email" type="email" autocomplete="email" required>
-        <button type="submit" disabled>Continue to Payment</button>
-      </form>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <div class="footer-grid">
-      <div class="brand"><img class="brand-logo" src="images/jovick-logo.jpg" alt=""><span>JOVICK <small>LUXE HOTEL</small></span></div>
-      <nav aria-label="Footer navigation"><h3>Quick Links</h3>
-        <a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="about.html">About</a>
-        <a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
-      </nav>
-      <div><h3>Contact Info</h3><a href="tel:+2349158950008">+234 915 895 0008</a>
-        <a href="mailto:josiahjohnpaul123@gmail.com">josiahjohnpaul123@gmail.com</a><p>Abuja, Nigeria</p></div>
-    </div>
-    <p class="copyright">© 2026 Jovick Luxe Hotel. All rights reserved.</p>
-  </footer>
-</body>
+      <div class="footer-grid">
+        <div class="brand">
+          <img class="brand-logo" src="images/jovick-logo.jpg" alt="" /><span
+            >JOVICK <small>LUXE HOTEL</small></span
+          >
+        </div>
+        <nav aria-label="Footer navigation">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a><a href="rooms.html">Rooms</a
+          ><a href="about.html">About</a> <a href="gallery.html">Gallery</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+        <div>
+          <h3>Contact Info</h3>
+          <a href="tel:+2349158950008">+234 915 895 0008</a>
+          <a href="mailto:josiahjohnpaul123@gmail.com"
+            >josiahjohnpaul123@gmail.com</a
+          >
+          <p>Abuja, Nigeria</p>
+        </div>
+        <div>
+          <h3>Get in Touch</h3>
+          <a href="contact.html">Contact the hotel</a>
+          <a href="gallery.html">Explore the gallery</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Jovick Luxe Hotel. All rights reserved.</p>
+    </footer>
+  </body>
 </html>
